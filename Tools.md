@@ -1,6 +1,6 @@
 # List of tools and packages
 
-## Release 2020.01 
+## Release 2020.1 (February)
 
 * samtools=1.9 (latest being 1.10)
 * bbmap=38.76
