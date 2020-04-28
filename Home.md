@@ -3,5 +3,6 @@ Welcome to the gmh-sops wiki!
 ### Pipelines
 
 ### Tools
- * [Tools list](Tools)
+ * [Standard packages](Tools)
  * [kraken2](Kraken-2)
+ * [phylophlan3](Phylophlan-3)
