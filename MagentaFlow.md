@@ -1,7 +1,8 @@
 # MagentaFlow
-## Metagenomics and Metaviromics pipeline
 
 ![MagentaLogo](https://raw.githubusercontent.com/quadram-institute-bioscience/gmh-sops/master/docs/magenta_banner_small.png)
+
+## Metagenomics and Metaviromics pipeline
 
 _MagentaFlow_ is a workflow for the analysis of _whole metagenome shotgun_ experiments (using _Illumina Paired-End libraries_).
 
