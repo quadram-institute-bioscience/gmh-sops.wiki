@@ -16,3 +16,7 @@ It consists of:
    1. Gene prediction (Metaprokka 1.14.6c)
    1. Binning (using both MaxBin 2.2.7 and MetaBat 2.15, refining and combining the two using DAS_Tool 1.1.2)
    1. Functional analysis (eggNOG mapper 2.0.1)
+
+### Workflow
+
+![Workflow](https://github.com/quadram-institute-bioscience/gmh-sops/raw/master/docs/magenta_wf.png)
