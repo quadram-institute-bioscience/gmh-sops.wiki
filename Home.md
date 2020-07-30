@@ -1,8 +1,9 @@
 Welcome to the gmh-sops wiki!
 
 ### Pipelines
- * [Bacterial isolates (MisoFlow)](MisoFlow)
+ * [Human reads removal](HostZap)
  * [Metagenomes and Metaviromes](MagentaFlow)
+ * [MAGs and Bacterial isolates (MisoFlow)](MisoFlow)
 
 ### Tools
  * [Standard packages](Tools)
