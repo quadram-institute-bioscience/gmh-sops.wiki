@@ -106,7 +106,7 @@ Blankenberg, D. and Gordon, A. and Von Kuster, G. and Coraor, N. and Taylor, J. 
 ### Tools and their versions
 **tool; galaxy tool version; tool version**
 * fastp; 0.19.5+galaxy1; 0.19.5
-* Kraken2; 2.0.7_beta+galaxy0; 2.0.7_beta
+* Kraken2; 2.1.1+galaxy0; 2.1.1
 * MultiQC; 1.7.1; 1.7
 * Bracken; 2.2; 2.2
 * krona; 2.7.1; 2.7.1
