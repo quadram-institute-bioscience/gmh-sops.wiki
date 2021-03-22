@@ -113,21 +113,21 @@ Blankenberg, D. and Gordon, A. and Von Kuster, G. and Coraor, N. and Taylor, J. 
 ### Tools and their versions
 
 tool; galaxy tool version; tool version
-fastp; 0.19.5+galaxy1; 0.19.5
-Kraken2; 2.0.7_beta+galaxy0; 2.0.7_beta
-MultiQC; 1.7.1; 1.7
-MetaPhlAn2; 2.6.0.0; 2.6.0
-Merge (MetaPhlAn2); 2.6.0.0; 2.6.0
-HUMAnN2; 0.11.1.0; 0.11.2
-Renormalize (HUMAnN2); 0.11.1.0; 0.11.1
-Join (HUMAnN2); 0.11.1.0; 0.11.1
-Bracken; 2.2; 2.2
-krona; 2.7.1; 2.7.1
-FASTQ interlacer; 1.2.0.1; galaxy_internal
-Extract element identifiers; 0.0.2; galaxy_internal
-Build List; 1.0.0; galaxy_internal
-Flatten Collection; 1.0.0; galaxy_internal
-Replace Text; 1.1.2; galaxy_internal
-Relabel List Identifiers; 1.0.0; galaxy_internal
-Merge Collections; 1.0.0; galaxy_internal
-Bundle Collection; 1.0.2; galaxy_internal
+* fastp; 0.19.5+galaxy1; 0.19.5
+* Kraken2; 2.0.7_beta+galaxy0; 2.0.7_beta
+* MultiQC; 1.7.1; 1.7
+* MetaPhlAn2; 2.6.0.0; 2.6.0
+* Merge (MetaPhlAn2); 2.6.0.0; 2.6.0
+* HUMAnN2; 0.11.1.0; 0.11.2
+* Renormalize (HUMAnN2); 0.11.1.0; 0.11.1
+* Join (HUMAnN2); 0.11.1.0; 0.11.1
+* Bracken; 2.2; 2.2
+* krona; 2.7.1; 2.7.1
+* FASTQ interlacer; 1.2.0.1; galaxy_internal
+* Extract element identifiers; 0.0.2; galaxy_internal
+* Build List; 1.0.0; galaxy_internal
+* Flatten Collection; 1.0.0; galaxy_internal
+* Replace Text; 1.1.2; galaxy_internal
+* Relabel List Identifiers; 1.0.0; galaxy_internal
+* Merge Collections; 1.0.0; galaxy_internal
+* Bundle Collection; 1.0.2; galaxy_internal
