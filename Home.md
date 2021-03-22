@@ -4,7 +4,9 @@ Welcome to the gmh-sops wiki!
  * [Human reads removal](HostZap)
  * [Metagenomes and Metaviromes](MagentaFlow)
  * [MAGs and Bacterial isolates (MisoFlow)](MisoFlow)
- * [QC of shotgun metagenomics (Galaxy)](https://github.com/quadram-institute-bioscience/gmh-sops/wiki/Galaxy---QC)
+ * QC of shotgun metagenomics (Galaxy)
+ * Read profiling of shotgun metagenomics (Galaxy)
+ * Assembly-based analyses of shotgun metagenomics (Galaxy)
 
 ### Tools
  * [Standard packages](Tools)
