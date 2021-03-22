@@ -90,3 +90,44 @@ Usage:
 
 8. Example of multiQC report
 
+### Tool citations
+
+Galaxy: https://galaxyproject.org/citing-galaxy/
+
+Abubucker, Sahar and Segata, Nicola and Goll, Johannes and Schubert, Alyxandria M. and Izard, Jacques and Cantarel, Brandi L. and Rodriguez-Mueller, Beltran and Zucker, Jeremy and Thiagarajan, Mathangi and Henrissat, Bernard and et al. (2012). Metabolic Reconstruction for Metagenomic Data and Its Application to the Human Microbiome. In PLoS Computational Biology, 8 (6), pp. e1002358. [doi:10.1371/journal.pcbi.1002358][Link]
+
+Ondov, Brian D and Bergman, Nicholas H and Phillippy, Adam M (2011). Interactive metagenomic visualization in a Web browser. In BMC Bioinformatics, 12 (1). [doi:10.1186/1471-2105-12-385][Link]
+
+Chen, Shifu and Zhou, Yanqing and Chen, Yaru and Gu, Jia (2018). fastp: an ultra-fast all-in-one FASTQ preprocessor. [doi:10.1101/274100][Link]
+
+Ewels, Philip and Magnusson, MÃ¥ns and Lundin, Sverker and KÃ¤ller, Max (2016). MultiQC: summarize analysis results for multiple tools and samples in a single report. In Bioinformatics, 32 (19), pp. 3047â3048. [doi:10.1093/bioinformatics/btw354][Link]
+
+Truong, Duy Tin and Franzosa, Eric A and Tickle, Timothy L and Scholz, Matthias and Weingart, George and Pasolli, Edoardo and Tett, Adrian and Huttenhower, Curtis and Segata, Nicola (2015). MetaPhlAn2 for enhanced metagenomic taxonomic profiling. In Nature Methods, 12 (10), pp. 902â903. [doi:10.1038/nmeth.3589][Link]
+
+Lu, Jennifer and Breitwieser, Florian P. and Thielen, Peter and Salzberg, Steven L. (2017). Bracken: estimating species abundance in metagenomics data. In PeerJ Computer Science, 3, pp. e104. [doi:10.7717/peerj-cs.104][Link]
+
+Wood, Derrick E and Salzberg, Steven L (2014). Kraken: ultrafast metagenomic sequence classification using exact alignments. In Genome Biology, 15 (3), pp. R46. [doi:10.1186/gb-2014-15-3-r46][Link]
+
+Blankenberg, D. and Gordon, A. and Von Kuster, G. and Coraor, N. and Taylor, J. and Nekrutenko, A. (2010). Manipulation of FASTQ data with Galaxy. In Bioinformatics, 26 (14), pp. 1783â1785. [doi:10.1093/bioinformatics/btq281][Link]
+
+### Tools and their versions
+
+tool; galaxy tool version; tool version
+fastp; 0.19.5+galaxy1; 0.19.5
+Kraken2; 2.0.7_beta+galaxy0; 2.0.7_beta
+MultiQC; 1.7.1; 1.7
+MetaPhlAn2; 2.6.0.0; 2.6.0
+Merge (MetaPhlAn2); 2.6.0.0; 2.6.0
+HUMAnN2; 0.11.1.0; 0.11.2
+Renormalize (HUMAnN2); 0.11.1.0; 0.11.1
+Join (HUMAnN2); 0.11.1.0; 0.11.1
+Bracken; 2.2; 2.2
+krona; 2.7.1; 2.7.1
+FASTQ interlacer; 1.2.0.1; galaxy_internal
+Extract element identifiers; 0.0.2; galaxy_internal
+Build List; 1.0.0; galaxy_internal
+Flatten Collection; 1.0.0; galaxy_internal
+Replace Text; 1.1.2; galaxy_internal
+Relabel List Identifiers; 1.0.0; galaxy_internal
+Merge Collections; 1.0.0; galaxy_internal
+Bundle Collection; 1.0.2; galaxy_internal
