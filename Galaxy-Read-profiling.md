@@ -74,6 +74,8 @@ Usage:
    * Download [workflow](https://galaxy.quadram.ac.uk/galaxy/u/ansorge/w/readprofilingwf20nohost)
    * Import workflow into your own Galaxy environment
 
+![](https://github.com/quadram-institute-bioscience/gmh-sops/blob/master/galaxy-pipelines/images/importworkflow.png)
+
 2. Import data
    * from IRIDA the reads are already imported in the correct format (paired collection)
    * from other source of choice
@@ -81,6 +83,8 @@ Usage:
 3. Modify the settings if needed
 
 4. Modify host reference if needed
+
+![](https://github.com/quadram-institute-bioscience/gmh-sops/blob/master/galaxy-pipelines/images/modifyhostref.png)
 
 5. Run workflow on imported read collection
 
@@ -114,7 +118,7 @@ Blankenberg, D. and Gordon, A. and Von Kuster, G. and Coraor, N. and Taylor, J. 
 
 tool; galaxy tool version; tool version
 * fastp; 0.19.5+galaxy1; 0.19.5
-* Kraken2; 2.0.7_beta+galaxy0; 2.0.7_beta
+* Kraken2; 2.1.1+galaxy0; 2.1.1
 * MultiQC; 1.7.1; 1.7
 * MetaPhlAn2; 2.6.0.0; 2.6.0
 * Merge (MetaPhlAn2); 2.6.0.0; 2.6.0
