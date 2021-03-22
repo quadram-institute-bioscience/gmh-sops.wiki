@@ -1,1 +1,1 @@
-# Galaxy pipelines for metagnomics
+## Galaxy pipelines for metagnomics
