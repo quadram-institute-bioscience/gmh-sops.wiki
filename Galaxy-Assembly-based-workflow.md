@@ -112,7 +112,7 @@ Kang, Dongwan D. and Li, Feng and Kirton, Edward and Thomas, Ashleigh and Egan, 
 tool; galaxy tool version; tool version
 * fastp; 0.19.5; 0.19.5
 * metaSpades; 3.9.0; 3.9.0
-* Kraken2; 2.0.7_beta+galaxy0; 2.0.7_beta
+* Kraken2; 2.1.1+galaxy0; 2.1.1
 * Quast; 5.0.2; 5.0.2
 * Bowtie2; 2.3.4.3+galaxy0; 2.3.4.1
 * Prokka; 1.13; 1.13.3
