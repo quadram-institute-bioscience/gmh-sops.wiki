@@ -4,7 +4,7 @@ Details
 
 Description: _Assembly_wf_2.0_ - Galaxy workflow to perform assembly-based metagenomic analysis of shotgun sequencing data. The galaxy workflow performs quality trimming, host read removal, assembly, binning, and annotation on paired-read collections in Galaxy. For this, the user needs to manually import reads into Galaxy, which can be easily done via direct import from [IRIDA](http://db.informatics.quadram.ac.uk/irida/login).  
 
-Contact person: Rebecca Ansorge
+Contact person: Rebecca Ansorge (rebecca.ansorge@quadram.ac.uk)
 
 Source: XXX
 
