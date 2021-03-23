@@ -92,7 +92,11 @@ Usage:
 
 7. Example of history when running workflow on a collection of 2 samples
 
+![](https://github.com/quadram-institute-bioscience/gmh-sops/blob/master/galaxy-pipelines/images/historyprofiling.png)
+
 8. Example of multiQC report
+
+![](https://github.com/quadram-institute-bioscience/gmh-sops/blob/master/galaxy-pipelines/images/multiqcprofile.png)
 
 ### Tool citations
 
