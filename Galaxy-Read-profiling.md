@@ -45,7 +45,7 @@ Workflow description:
    1. default database is: human_20200311 (human) - adapt as needed (see below for instructions)
    1. note: for all profiling the host reads were excluded
 1. Taxonomic profiling of filtered reads with _**[Kraken2](https://github.com/DerrickWood/kraken2/wiki/Manual)**_: confidence threshold 0.5
-   1. database: kraken2_db_20190111
+   1. database: kraken2_db_20190111 (other databases available)
    1. Bayesian Re-estimation of Abundance with Kraken with _**Bracken**_
    1. Visualization or per-sample profiles as a _**Krona**_ diagram (can be explored interactively)
 1. Taxonomic profiling of filtered reads with _**[MetaPhlan2](https://github.com/biobakery/biobakery/wiki/metaphlan2)**_ 
