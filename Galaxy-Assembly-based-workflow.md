@@ -59,6 +59,8 @@ Pipeline parameters can be modified by user if needed. Generally, the workflow _
      1. Download workflow from: -TBD-
      1. Import workflow into your own Galaxy environment
 
+![](https://github.com/quadram-institute-bioscience/gmh-sops/blob/master/galaxy-pipelines/images/importworkflow.png)
+
 1. Import data
 
      1. from IRIDA the reads are already imported in the correct format (paired collection)
@@ -68,14 +70,19 @@ Pipeline parameters can be modified by user if needed. Generally, the workflow _
 
 1. Modify host reference if needed
 
+![](https://github.com/quadram-institute-bioscience/gmh-sops/blob/master/galaxy-pipelines/images/modifyhostref.png)
+
 1. Run workflow on imported read collection
 
 1. Explore results within Galaxy or download zip-folder(s) containing all relevant output files 
 
 1. Example of history when workflow when is run with 2 samples
 
-1. Example of multiQC report
+![](https://github.com/quadram-institute-bioscience/gmh-sops/blob/master/galaxy-pipelines/images/historyassembly.png)
 
+1. Example of (partial) multiQC report
+
+![](https://github.com/quadram-institute-bioscience/gmh-sops/blob/master/galaxy-pipelines/images/multiqcassembly.png)
 
 ### Tool citations
 
