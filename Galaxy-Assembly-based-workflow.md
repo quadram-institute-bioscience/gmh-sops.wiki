@@ -6,7 +6,7 @@ Description: _Assembly_wf_2.0_ - Galaxy workflow to perform assembly-based metag
 
 Contact person: Rebecca Ansorge (rebecca.ansorge@quadram.ac.uk)
 
-Source: XXX
+Source: https://galaxy.quadram.ac.uk/galaxy/u/ansorge/w/assemblywf20
 
 ### Input
 
