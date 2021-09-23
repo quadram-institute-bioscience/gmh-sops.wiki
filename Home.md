@@ -12,3 +12,8 @@ Welcome to the gmh-sops wiki!
  * [Standard packages](Tools)
  * [kraken2](Kraken-2)
  * [phylophlan3](Phylophlan-3)
+
+
+### Methodological notes
+ * [Metabarcoding analysis using Lotus 1.64](lotus-164)
+ * [Whole Metagenome Shotgun profiling (2020)](wms-2020)
