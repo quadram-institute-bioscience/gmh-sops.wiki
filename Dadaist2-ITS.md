@@ -5,12 +5,14 @@ The quality profile of the raw reads (in FASTQ format) was assessed using _Fastp
 
 ### Identification and classification of Amplicon Sequence Variants (ASVs)
 
-The sequencing reads have been analysed using the automated pipeline Dadaist2 (Ansorge 2021) with the `--join` parameter used for ITS analysis. 
+The sequencing reads have been analysed using the automated pipeline Dadaist2 (Ansorge 2021) with the `--join` parameter used for ITS analysis, which embeds the following steps described in this paragraph.
 The preprocessing relied on _SeqFu 1.8_ (Telatin 2021) to identify the qualified region of the reads and to remove the locus-specific primers (forward: `CTTGGTCATTTAGAGGAAGTAA`, reverse: `TTACTTCCTCTAAATGACCAAG`, for ITS, and forward: `CCTACGGGNGGCWGCAG`, reverse: `GGACTACHVGGGTATCTAATCC` for 16S rDNA). 
 The identification of representative sequences has been performed using DADA2 (Callahan 2016), and their taxonomic assignment was performed using against the SILVA database release 138 (Quast 2013), for 16S ribosomal sequences, and the UNITE database release 8.2 for the ITS1 sequences (Nilsson 2019).
 
-### Numerical ecology analyses
-Normalization of the feature table and calculation of alpha-diversity and beta-diversity metrics has been performed according to the "Rhea" protocol, and its R scripts (Lagkouvardos 2017).
+### Normalization, numerical ecology and plots
+Data normalization and diversity were produced using the Rhea scripts (Lagkouvardos 2017), and the final tables exported to be further analysed and plotted using MicrobiomeAnalyst (Dhariwal 2017), and the built-in plotting provided by Dadaist2.
+
+
 
 ## References
 
@@ -22,6 +24,7 @@ Normalization of the feature table and calculation of alpha-diversity and beta-d
 * Quast C, Pruesse E, Yilmaz P, et al. **The SILVA ribosomal RNA gene database project: improved data processing and web-based tools**. Nucleic Acids Research. 2013 Jan;41(Database issue):D590-6. DOI: 10.1093/nar/gks1219. PMID: 23193283; PMCID: PMC3531112.
 * Nilsson RH, Larsson KH, Taylor AFS, et al. **The UNITE database for molecular identification of fungi: handling dark taxa and parallel taxonomic classifications**. Nucleic Acids Research. 2019 Jan;47(D1):D259-D264. DOI: 10.1093/nar/gky1022. PMID: 30371820; PMCID: PMC6324048.
 * Lagkouvardos I, Fischer S, Kumar N, Clavel T. **Rhea: a transparent and modular R pipeline for microbial profiling based on 16S rRNA gene amplicons**. Peerj. 2017 ;5:e2836. DOI: 10.7717/peerj.2836. PMID: 28097056
+* Dhariwal A, Chong J, Habib S, et al. MicrobiomeAnalyst: a web-based tool for comprehensive statistical, visual and meta-analysis of microbiome data. Nucleic Acids Research. 2017 Jul;45(W1):W180-W188. DOI: 10.1093/nar/gkx295. PMID: 28449106; PMCID: PMC5570177.
 
 _If using cutadapt, cite also_
 
