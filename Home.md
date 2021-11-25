@@ -16,4 +16,5 @@ Welcome to the gmh-sops wiki!
 
 ### Methodological notes
  * [Metabarcoding analysis using Lotus 1.64](Lotus-1.64)
+ * [Metabarcoding analysis using Dadaist2](Dadaist2)
  * [Whole Metagenome Shotgun profiling (2020)](wms-2020)
