@@ -7,7 +7,7 @@ The quality profile of the raw reads (in FASTQ format) was assessed using _Fastp
 
 The sequencing reads have been analysed using the automated pipeline Dadaist2 (Ansorge 2021) with the `--join` parameter used for ITS analysis, which embeds the following steps described in this paragraph.
 The preprocessing relied on _SeqFu 1.8_ (Telatin 2021) to identify the qualified region of the reads and to remove the locus-specific primers (forward: `CTTGGTCATTTAGAGGAAGTAA`, reverse: `TTACTTCCTCTAAATGACCAAG`, for ITS, and forward: `CCTACGGGNGGCWGCAG`, reverse: `GGACTACHVGGGTATCTAATCC` for 16S rDNA). 
-The identification of representative sequences has been performed using DADA2 (Callahan 2016), and their taxonomic assignment was performed using against the SILVA database release 138 (Quast 2013), for 16S ribosomal sequences, and the UNITE database release 8.2 for the ITS1 sequences (Nilsson 2019).
+The identification of representative sequences has been performed using DADA2 (Callahan 2016), and their taxonomic assignment was performed using against the SILVA database release 138 (Quast 2013), for 16S ribosomal sequences, and the UNITE database release 8.2 for the ITS1 sequences (Nilsson 2019) using the DECIPHER R package (Wright 2016).
 The multiple alignment of the representative sequences was performed using ClustalO (Sievers 2021) and the guide tree was produced using FastTree (Prince 2009).
 
 ### Normalization, numerical ecology and plots
@@ -21,6 +21,7 @@ Data normalization and diversity were produced using the Rhea scripts (Lagkouvar
 * Telatin A, Fariselli P, Birolo G. **SeqFu: A Suite of Utilities for the Robust and Reproducible Manipulation of Sequence Files**. Bioengineering (Basel, Switzerland). 2021 May;8(5). DOI: 10.3390/bioengineering8050059. PMID: 34066939
 * Ansorge R;, Birolo G, James SA, Telatin A. **Dadaist2: A Toolkit to Automate and Simplify Statistical Analysis and Plotting of Metabarcoding Experiments**. Int. J. Mol. Sci. 2021, 22, 5309. https://doi.org/10.3390/ijms22105309
 * Callahan BJ, McMurdie PJ, Rosen MJ, et al. DADA2: High-resolution sample inference from Illumina amplicon data. Nature Methods. 2016 Jul;13(7):581-583. DOI: 10.1038/nmeth.3869. PMID: 27214047; PMCID: PMC4927377.
+* Wright ES (2016). **Using DECIPHER v2.0 to Analyze Big Biological Sequence Data in R.** The R Journal, 8(1), 352-359.
 * Cole JR, Chai B, Farris RJ, et al. **The Ribosomal Database Project (RDP-II): sequences and tools for high-throughput rRNA analysis**. Nucleic Acids Research. 2005 Jan;33(Database issue):D294-6. DOI: 10.1093/nar/gki038. PMID: 15608200; PMCID: PMC539992.
 * Quast C, Pruesse E, Yilmaz P, et al. **The SILVA ribosomal RNA gene database project: improved data processing and web-based tools**. Nucleic Acids Research. 2013 Jan;41(Database issue):D590-6. DOI: 10.1093/nar/gks1219. PMID: 23193283; PMCID: PMC3531112.
 * Nilsson RH, Larsson KH, Taylor AFS, et al. **The UNITE database for molecular identification of fungi: handling dark taxa and parallel taxonomic classifications**. Nucleic Acids Research. 2019 Jan;47(D1):D259-D264. DOI: 10.1093/nar/gky1022. PMID: 30371820; PMCID: PMC6324048.
