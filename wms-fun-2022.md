@@ -10,7 +10,7 @@ The functional profile of each sample i.e. `Genefamilies and Pathways` were join
 
 The in-house script was used to estimate the top N Genefamilies/pathways by filtering the taxa level contribution and `UNMAPPED/UNINTEGRATED` from the summary files. The scripts can be found here [Humann3_manipulator](https://github.com/quadram-institute-bioscience/gmhscripts/tree/main/tasks/Humann3_manipulator).
 
-The Top N genefamilies/pathways abundance across the samples was visualized using the bubble plot. The script to generate the plots are found here [coming soon]
+A QC plot and the top N genefamilies/pathways abundance across the samples was visualized. The Rscript to generate the plots can be found here [coming soon]
 
 Reports of the results have been generated using MultiQC (Ewels 2016).
 All the tools have been retrieved from the BioConda (Grüning 2018) repository. 
