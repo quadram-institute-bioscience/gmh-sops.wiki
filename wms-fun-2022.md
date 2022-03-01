@@ -4,7 +4,13 @@
 
 Raw sequences have been quality checked with SeqFu 1.8.5 (Telatin 2021) and filtered using Fastp (Chen 2018) to remove sequences with any bases below Phred 15. Human reads have been filtered using Kraken 2 (Wood 2019) against the Human genome (release _hg19_). The integrated pre-processing pipeline is available at [https://github.com/telatin/cleanup](https://github.com/telatin/cleanup).
 
-Functional profiling of the samples has been performed using the Humann 3.0 package from the Biobackery suite (McIver 2018; Beghini 2021), that was run storing the intermediate taxonomic annotation provided by Metaphlan 3.0.
+Functional profiling of the samples has been performed using the Humann 3.0 package from the Biobackery suite (McIver 2018; Beghini 2021), which was run storing the intermediate taxonomic annotation provided by Metaphlan 3.0.
+
+The functional profile of each sample i.e. `Genefamilies and Pathways` were joined using the utility script [human_join_tables](https://github.com/biobakery/humann#humann_join_tables) into the respective summary files (i.e. Genefamilies.tsv and pathabundance.tsv).
+
+The in-house script was used to estimate the top N Genefamilies/pathways by filtering the taxa level contribution and `UNMAPPED/UNINTEGRATED` from the summary files. The scripts can be found here [Humann3_manipulator](https://github.com/quadram-institute-bioscience/gmhscripts/tree/main/tasks/Humann3_manipulator).
+
+The Top N genefamilies/pathways abundance across the samples was visualized using the bubble plot. The script to generate the plots are found here [coming soon]
 
 Reports of the results have been generated using MultiQC (Ewels 2016).
 All the tools have been retrieved from the BioConda (Grüning 2018) repository. 
