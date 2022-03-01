@@ -1,3 +1,5 @@
+# Functional profiling of WMS data
+
 ## Methods 
 
 Raw sequences have been quality checked with SeqFu 1.8.5 (Telatin 2021) and filtered using Fastp (Chen 2018) to remove sequences with any bases below Phred 15. Human reads have been filtered using Kraken 2 (Wood 2019) against the Human genome (release _hg19_). The integrated pre-processing pipeline is available at [https://github.com/telatin/cleanup](https://github.com/telatin/cleanup).
