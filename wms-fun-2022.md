@@ -8,7 +8,7 @@ Functional profiling of the samples has been performed using the Humann 3.0 pack
 
 The functional profile of each sample i.e. `Genefamilies and Pathways` were joined using the utility script [human_join_tables](https://github.com/biobakery/humann#humann_join_tables) into the respective summary files (i.e. Genefamilies.tsv and pathabundance.tsv).
 
-In-house script (`./scripts/extract_genefamilies.py and ./scripts/extract_pathabundance.py`) was used to estimate the top N Genefamilies/pathways by filtering the taxa level contribution and `UNMAPPED/UNINTEGRATED` from the summary files. The scripts can be found here [Functional_profiling](https://github.com/quadram-institute-bioscience/gmh-sops/tree/master/functional_profiling).
+In-house script (`./scripts/extract_genefamilies.py and ./scripts/extract_pathabundance.py`) was used to estimate the top N Genefamilies/pathways by filtering the taxa level contribution and `UNMAPPED/UNINTEGRATED` from the summary files. The `scripts` and the `input files` can be found here [Functional_profiling](https://github.com/quadram-institute-bioscience/gmh-sops/tree/master/functional_profiling).
 
 A QC plot and the top N genefamilies/pathways abundance across the samples was visualized. The Rscript to generate the plots can be found here [Functional_profiling](https://github.com/quadram-institute-bioscience/gmh-sops/tree/master/functional_profiling).
 
