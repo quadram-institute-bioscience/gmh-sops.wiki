@@ -26,10 +26,10 @@ The summary file were used for the estimation of top 10 genefamilies/pathways fo
    * **`Estimation of top 10 Genefamilies/pathways:`**
      * *In whole experiments*
         * `GeneFamilies.tsv or PathAbundance.tsv` was used as input for the python scripts.
-        *  The top 10 Genefamilies/Pathways were estimated at community level (that means species level abundance were discarded).
-        *  The 'UNMAPPED' and 'UNINTEGRATED' rows were filtered off from the analysis.
+        *  The top 10 Genefamilies/Pathways were estimated at community level (that means species-level abundance were discarded).
+        *  The 'UNMAPPED' and 'UNINTEGRATED' rows were filtered from the analysis.
         *  First the `total abundance` of a genefamily/pathway was estimated by summing up their abundance across the samples.
-        *  Then `total abundance` were sorted in decreasing order and top 10 genefamilies/pathways were extracted.
+        *  Then `total abundance` were sorted in decreasing order and the top 10 genefamilies/pathways were extracted.
         *  The abundance of top 10 genefamilies/pathways per sample were extracted and all other genefamilies/pathways are grouped into 'others'.
         *  Relative abundance of top 10 genefamilies/pathways within a sample were estimated by: For e.g.,
             `Relative abundance of genefamily or pathway A in sample 1 = (abundance of genefamily or pathway A in sample 1)/(total abundance of genefamilies or     pathways in sample 1`)
