@@ -7,12 +7,13 @@ Welcome to the gmh-sops wiki!
  * QC of shotgun metagenomics (Galaxy)
  * Read profiling of shotgun metagenomics (Galaxy)
  * Assembly-based analyses of shotgun metagenomics (Galaxy)
- * Function profiling of shotgun metagenomics
+
 
 ### Tools
  * [Standard packages](Tools)
  * [kraken2](Kraken-2)
  * [phylophlan3](Phylophlan-3)
+ * Humann3 and Metaphlan3
 
 
 ### Methodological notes
