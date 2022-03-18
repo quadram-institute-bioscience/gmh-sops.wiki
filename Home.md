@@ -13,7 +13,8 @@ Welcome to the gmh-sops wiki!
  * [Standard packages](Tools)
  * [kraken2](Kraken-2)
  * [phylophlan3](Phylophlan-3)
- * Humann3 and Metaphlan3
+ * Metaphlan3
+ * Humann3
 
 
 ### Methodological notes
