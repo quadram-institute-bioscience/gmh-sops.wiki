@@ -2,12 +2,12 @@
 
 MetaPhlAn is a computational tool for profiling the composition of microbial communities (Bacteria, Archaea and Eukaryotes) from metagenomic shotgun sequencing data (i.e. not 16S) with species-level. For further information about installation and run the pipeline click here [Metaphlan3](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0).
 
-## Output
+### Output Files
 Metaphlan produces following output for shortgun metagenomic reads of a sample:
-1. **$SAMPLE.bowtie2out.txt** (For details: [output format](https://github.com/biobakery/biobakery/wiki/metaphlan3#output-files)): \
+1. [$SAMPLE.bowtie2out.txt](https://github.com/biobakery/biobakery/wiki/metaphlan3#output-files): \
 This an intermediate file containing the mapping results to unique sequence markers. Alignments are listed one per line in tab-separated columns of read and reference marker.
 
-2. **$SAMPLE_profile.txt or $SAMPLE__metaphlan_bugs_list.tsv:** \
+2. [$SAMPLE_profile.txt or $SAMPLE__metaphlan_bugs_list.tsv](https://github.com/biobakery/biobakery/wiki/metaphlan3#output-files): \
 This is the main output file which we are interested in. This file contains the final computed organism abundances. Organism abundances are listed one clade per line, tab-separated from the clade's percent abundance:
 
 ```
@@ -46,7 +46,7 @@ Note: Each taxonomic level will sum to 100%; that is, the sum of all kingdom-lev
 
 For detailed explanation [refer here.](https://github.com/biobakery/biobakery/wiki/metaphlan3#output-files)
 
-## Combining tables
+### Combining tables
 
 The script **merge_metaphlan_tables.py** allows to combine MetaPhlAn output from several samples to be merged into one table Bugs (rows) vs Samples (columns) with the table enlisting the relative normalised abundances per sample per bug. [https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0#merging-tables](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0#merging-tables)
 
@@ -68,4 +68,24 @@ k__Archaea|p__Euryarchaeota|c__Methanobacteria|o__Methanobacteriales|f__Methanob
 ```
 
 # Humann
+HUMAnN is a pipeline for profiling the presence/absence and abundance of microbial pathways in a community from metagenomic or metatranscriptomic sequencing data (typically millions of short DNA/RNA reads). This process, referred to as functional profiling, aims to describe the metabolic potential of a microbial community and its members. For further information about the pipeline please refer to [HUMAnN 3.0 User Manual](https://github.com/biobakery/humann#humann-30-user-manual)
+
+Does not use the paired-end reads information for computation. That means paired-end reads are treated as single-end reads of a sample.
+
+### Installation, Databases and Usage
+* For initial installation of HUMAnN 3.0: [https://github.com/biobakery/humann#initial-installation](https://github.com/biobakery/humann#initial-installation)
+* For downloading and configuring the databases: [https://github.com/biobakery/humann#5-download-the-databases](https://github.com/biobakery/humann#5-download-the-databases)
+* For running the pipeline: [https://github.com/biobakery/humann#how-to-run](https://github.com/biobakery/humann#how-to-run)
+* Input file formats: [https://github.com/biobakery/humann#main-workflow](https://github.com/biobakery/humann#main-workflow)
+
+**Note: HUManN pipeline works with single read file. Hence, prepare an interleaved fastq file as input from the paired-end reads of a sample.**
+
+### Output files
+On successful completion of the pipeline on a metagenomic reads of a sample, it produces three outputs.
+1. [Gene Families File](https://github.com/biobakery/humann#1-gene-families-file)
+2. [Path Abundance File](https://github.com/biobakery/humann#2-pathway-abundance-file)
+3. [Pathway coverage file](https://github.com/biobakery/humann#3-pathway-coverage-file)
+
+
+
 
