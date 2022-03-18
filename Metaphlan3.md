@@ -1,0 +1,46 @@
+# Introduction
+
+MetaPhlAn is a computational tool for profiling the composition of microbial communities (Bacteria, Archaea and Eukaryotes) from metagenomic shotgun sequencing data (i.e. not 16S) with species-level. For further information click here [Metaphlan3](https://github.com/biobakery/MetaPhlAn)
+
+# Installation
+
+You can install MetaPhlAn by running
+```
+$ conda install -c bioconda python=3.7 metaphlan
+```
+
+# How to run
+Please refer to section [Basic Usage](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0#basic-usage)
+
+# Output
+Metaphlan produces following output for shortgun metagenomic reads of a sample:
+1. **$SAMPLE.bowtie2out.txt** (For details: [output format](https://github.com/biobakery/biobakery/wiki/metaphlan3#output-files)): \
+This an intermediate file containing the mapping results to unique sequence markers. Alignments are listed one per line in tab-separated columns of read and reference marker.
+
+2. **$SAMPLE_profile.txt or $SAMPLE__metaphlan_bugs_list.tsv:** \
+This is the main output file which we are interested in. This file contains the final computed organism abundances. Organism abundances are listed one clade per line, tab-separated from the clade's percent abundance:
+
+```
+#mpa_v30_CHOCOPhlAn_201901
+#/opt/software/humann/bin/metaphlan ~/tmp0i7t6gma -x mpa_v30_CHOCOPhlAn_201901 --bowtie2db ~/mpa/mpa_v30_CHOCOPhlAn_201901/ --o ~/$SAMPLE_metaphlan_bugs_list.tsv --input_type fastq --bowtie2out ~/SMAPLE/$SAMPLE_humann_temp/$SAMPLE_metaphlan_bowtie2.txt --nproc 16
+#SampleID	Metaphlan_Analysis
+#SampleID	$SAMPLE
+#clade_name	NCBI_tax_id	relative_abundance	additional_species
+k__Bacteria	2	99.9472	
+k__Archaea	2157	0.0528	
+k__Bacteria|p__Firmicutes	2|1239	76.3641	
+k__Bacteria|p__Bacteroidetes	2|976	22.03415	
+k__Bacteria|p__Actinobacteria	2|201174	1.46012	
+k__Bacteria|p__Proteobacteria	2|1224	0.08884	
+k__Archaea|p__Euryarchaeota	2157|28890	0.0528	
+k__Bacteria|p__Firmicutes|c__Clostridia	2|1239|186801	69.53105	
+k__Bacteria|p__Bacteroidetes|c__Bacteroidia	2|976|200643	22.03415	
+k__Bacteria|p__Firmicutes|c__Bacilli	2|1239|91061	4.40339	
+k__Bacteria|p__Firmicutes|c__Negativicutes	2|1239|909932	2.3387	
+k__Bacteria|p__Actinobacteria|c__Actinobacteria	2|201174|1760	1.02661	
+k__Bacteria|p__Actinobacteria|c__Coriobacteriia	2|201174|84998	0.43351	
+
+```
+
+
+
