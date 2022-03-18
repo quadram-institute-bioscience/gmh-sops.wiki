@@ -1,4 +1,4 @@
-# Introduction
+# Metaphlan
 
 MetaPhlAn is a computational tool for profiling the composition of microbial communities (Bacteria, Archaea and Eukaryotes) from metagenomic shotgun sequencing data (i.e. not 16S) with species-level. For further information about installation and run the pipeline click here [Metaphlan3](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0).
 
@@ -46,3 +46,23 @@ Note: Each taxonomic level will sum to 100%; that is, the sum of all kingdom-lev
 
 For detailed explanation [refer here.](https://github.com/biobakery/biobakery/wiki/metaphlan3#output-files)
 
+# Combining tables
+
+The script **merge_metaphlan_tables.py** allows to combine MetaPhlAn output from several samples to be merged into one table Bugs (rows) vs Samples (columns) with the table enlisting the relative normalised abundances per sample per bug. [https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0#merging-tables](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0#merging-tables)
+
+**How to run**
+```
+$ merge_metaphlan_tables.py Sample1_profile.txt Sample2_profile.txt Sample3_profile.txt Sample4_profile.txt > metaphlan_output3.txt output/merged_abundance_table.txt
+```
+**Output:**
+
+```
+#mpa_v30_CHOCOPhlAn_201901
+clade_name	NCBI_tax_id	Sample1_profile	Sample2_profile	Sample3_profile	Sample4_profile
+k__Archaea	2157	0	0	0.0225	0.0528
+k__Archaea|p__Euryarchaeota	2157|28890	0	0	0.0225	0.0528
+k__Archaea|p__Euryarchaeota|c__Methanobacteria	2157|28890|183925	0	0	0.0225	0.0528
+k__Archaea|p__Euryarchaeota|c__Methanobacteria|o__Methanobacteriales	2157|28890|183925|2158	0	0	0.0225	0.0528
+k__Archaea|p__Euryarchaeota|c__Methanobacteria|o__Methanobacteriales|f__Methanobacteriaceae	2157|28890|183925|2158|2159	0	0	0.0225	0.0528
+k__Archaea|p__Euryarchaeota|c__Methanobacteria|o__Methanobacteriales|f__Methanobacteriaceae|g__Methanobrevibacter	2157|28890|183925|2158|2159|2172	0	0	0.0225	0.0528
+```
