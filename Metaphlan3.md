@@ -1,16 +1,6 @@
 # Introduction
 
-MetaPhlAn is a computational tool for profiling the composition of microbial communities (Bacteria, Archaea and Eukaryotes) from metagenomic shotgun sequencing data (i.e. not 16S) with species-level. For further information click here [Metaphlan3](https://github.com/biobakery/MetaPhlAn)
-
-# Installation
-
-You can install MetaPhlAn by running
-```
-$ conda install -c bioconda python=3.7 metaphlan
-```
-
-# How to run
-Please refer to section [Basic Usage](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0#basic-usage)
+MetaPhlAn is a computational tool for profiling the composition of microbial communities (Bacteria, Archaea and Eukaryotes) from metagenomic shotgun sequencing data (i.e. not 16S) with species-level. For further information about installation and run the pipeline click here [Metaphlan3](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0).
 
 # Output
 Metaphlan produces following output for shortgun metagenomic reads of a sample:
@@ -41,6 +31,18 @@ k__Bacteria|p__Actinobacteria|c__Actinobacteria	2|201174|1760	1.02661
 k__Bacteria|p__Actinobacteria|c__Coriobacteriia	2|201174|84998	0.43351	
 
 ```
+**_clade_name:_** It ranges from taxonomic kingdoms (Bacteria, Archaea, etc.) through species. The taxonomic level of each clade is prefixed to indicate its level: \
+`Kingdom: k__`, `Phylum: p__`, `Class: c__`, `Order: o__`, `Family: f__`, `Genus: g__`, `Species: s__`.
 
+For eg: `k__Bacteria|p__Actinobacteria|c__Coriobacteriia`
 
+_**NCBI_tax_id:**_ Indicates the taxonomic id for each species at different taxonomic level. \
+For eg: `k__Bacteria|p__Actinobacteria|c__Coriobacteriia	2|201174|84998`
+
+_**relative abundance:**_ Shows the relative abundance of the species at lowest taxonomic level. \
+For eg: `k__Bacteria|p__Actinobacteria|c__Coriobacteriia	2|201174|84998	0.43351`. The relative abundance of clade `Class: Coribacteria` in the samples is 0.43351.
+
+Note: Each taxonomic level will sum to 100%; that is, the sum of all kingdom-level clades is 100%, the sum of all genus-level clades (including unclassified) is also 100%, and so forth.
+
+For detailed explanation [refer here.](https://github.com/biobakery/biobakery/wiki/metaphlan3#output-files)
 
