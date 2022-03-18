@@ -7,6 +7,7 @@ Welcome to the gmh-sops wiki!
  * QC of shotgun metagenomics (Galaxy)
  * Read profiling of shotgun metagenomics (Galaxy)
  * Assembly-based analyses of shotgun metagenomics (Galaxy)
+ * Function profiling of shotgun metagenomics
 
 ### Tools
  * [Standard packages](Tools)
