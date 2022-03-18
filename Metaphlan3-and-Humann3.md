@@ -2,7 +2,7 @@
 
 MetaPhlAn is a computational tool for profiling the composition of microbial communities (Bacteria, Archaea and Eukaryotes) from metagenomic shotgun sequencing data (i.e. not 16S) with species-level. For further information about installation and run the pipeline click here [Metaphlan3](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0).
 
-# Output
+## Output
 Metaphlan produces following output for shortgun metagenomic reads of a sample:
 1. **$SAMPLE.bowtie2out.txt** (For details: [output format](https://github.com/biobakery/biobakery/wiki/metaphlan3#output-files)): \
 This an intermediate file containing the mapping results to unique sequence markers. Alignments are listed one per line in tab-separated columns of read and reference marker.
@@ -46,7 +46,7 @@ Note: Each taxonomic level will sum to 100%; that is, the sum of all kingdom-lev
 
 For detailed explanation [refer here.](https://github.com/biobakery/biobakery/wiki/metaphlan3#output-files)
 
-# Combining tables
+## Combining tables
 
 The script **merge_metaphlan_tables.py** allows to combine MetaPhlAn output from several samples to be merged into one table Bugs (rows) vs Samples (columns) with the table enlisting the relative normalised abundances per sample per bug. [https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0#merging-tables](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0#merging-tables)
 
