@@ -137,12 +137,98 @@ GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|g__Blautia.s__Ru
 
 * This file details the abundance of each pathway in the community as a function of the abundances of the pathway's component reactions, with each reaction's abundance computed as the sum over abundances of genes catalyzing the reaction.
 * Pathways with zero abundance are not included in the file.
-* Pathway abundance (`For e.g. GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)	109.7337991462`) is proportional to the number of complete "copies" of the pathway in the community. Thus, for a simple linear pathway RXN1â†’RXN2â†’RXN3â†’RXN4, if RXN1 is 10 times as abundant as RXNs 2-4, the pathway abundance will be driven by the abundances of RXNs 2-4.
+* Pathway abundance is computed once at the community level and again for each species  (plus the "unclassified" stratum) using community- and species-level gene abundances along with the structure of the pathway.
+> Example of community-level pathway abundance: `PWY-7238: sucrose biosynthesis II	119.2533495596` \
+> Example of species-level pathway abundance: `PWY-7238: sucrose biosynthesis II|g__Eubacterium.s__Eubacterium_hallii	14.1151978910` \
+> Example of species-level (plus "unclassified" stratum): `PWY-7238: sucrose biosynthesis II|unclassified	103.4461062902`
+
+* Pathway abundance is proportional to the number of complete "copies" of the pathway in the community. Thus, for a simple linear pathway RXN1â†’RXN2â†’RXN3â†’RXN4, if RXN1 is 10 times as abundant as RXNs 2-4, the pathway abundance will be driven by the abundances of RXNs 2-4.
 * Unlike gene abundance, a pathway's community-level abundance is not necessarily the sum of its stratified abundance values. For example, continuing with the simple linear pathway example introduced above, if the abundances of RXNs 1-4 are [5, 5, 10, 10] in Species_A and [10, 10, 5, 5] in Species_B, HUMAnN 3.0 would report that Species_A and Species_B each contribute 5 complete copies of the pathway. However, at the community level, the reaction totals are [15, 15, 15, 15], and thus HUMAnN 3.0 would report 15 complete copies.
 * For further reference for the above explanation please refer here [https://forum.biobakery.org/t/humann3-pathway-abundance-table-pathway-sum-and-species-sum-different/1471](https://forum.biobakery.org/t/humann3-pathway-abundance-table-pathway-sum-and-species-sum-different/1471)
 * By default, HUMAnN 3.0 uses MetaCyc pathway definitions and MinPath to identify a parsimonious set of pathways which explain observed reactions in the community.
 
+**3. Pathway coverage File:**
+```
+# Pathway	sample_Coverage
+UNMAPPED	1.0000000000
+UNINTEGRATED	1.0000000000
+UNINTEGRATED|g__Blautia.s__Ruminococcus_gnavus	1.0000000000
+UNINTEGRATED|g__Eubacterium.s__Eubacterium_hallii	1.0000000000
+UNINTEGRATED|unclassified	1.0000000000
+PWY-7238: sucrose biosynthesis II	0.9999774377
+PWY-7238: sucrose biosynthesis II|unclassified	0.9999922305
+PWY-7238: sucrose biosynthesis II|g__Eubacterium.s__Eubacterium_hallii	0.3191650122
+PWY-5941: glycogen degradation II	0.9996921140
+PWY-5941: glycogen degradation II|unclassified	0.9994686473
+PWY-5941: glycogen degradation II|g__Eubacterium.s__Eubacterium_hallii	0.3929697139
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)	0.9993528050
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|unclassified	0.9984230945
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|g__Eubacterium.s__Eubacterium_hallii	0.6477012866
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|g__Blautia.s__Ruminococcus_gnavus	0.4838470893
+```
+* Pathway coverage shows the presence (1) and absence (0) of pathways in a community, **independent of their quantitative abundance.**
+* `A pathway with coverage = 1` means pathway is confidently detected (independent of its abundance), which implies that all of its member reactions were also confidently detected.
+* `A pathway with coverage = 0` means pathway is less confidently detected (independent of its abundance), as this implies that some of its member reactions were not confidently detected.
+* Like pathway abundance, pathway coverage is computed for the community as a whole, as well as for each detected species and the unclassified stratum.
+* **It is possible for a pathway to be confidently covered at the community level but never confidently detected from any single species.**
 
+### Merging output files:
+The output files per sample can be merged into one to produce a single report file with the utility script [humann_join_tables](https://github.com/biobakery/humann#humann_join_tables).
 
+**Merged Genefamiles**
 
+```
+# Gene Family	Sample1_Abundance-RPKs	Sample2_Abundance-RPKs	Sample3_Abundance-RPKs	Sample4_Abundance-RPKs
+UNMAPPED	11959846.0000000000	5042866.0000000000	1970791.0000000000	7644644.0000000000
+UniRef90_A0A014AUM0|unclassified	0	0	0	11.8890771065
+UniRef90_A0A015NZ08	0	4.4444444444	0	0
+UniRef90_A0A015NZ08|unclassified	0	4.4444444444	0	0
+UniRef90_A0A015P063	52.5107244035	19.4737274069	0	0
+UniRef90_A0A015P063|g__Bacteroides.s__Bacteroides_caccae	0.8748906387	0	0	0
+UniRef90_A0A015P063|g__Bacteroides.s__Bacteroides_cellulosilyticus	8.3606005716	3.4715116306	0	0
+UniRef90_A0A015P063|g__Bacteroides.s__Bacteroides_ovatus	4.8542525157	1.3966507690	0	0
+UniRef90_A0A015P063|g__Bacteroides.s__Bacteroides_thetaiotaomicron	1.3981127189	0	0	0
+UniRef90_A0A015P063|g__Bacteroides.s__Bacteroides_uniformis	0.6993006993	2.0974134182	0	0
+UniRef90_A0A015P063|g__Bacteroides.s__Bacteroides_vulgatus	30.0327923616	9.0131134493	0	0
+UniRef90_A0A015P063|g__Bacteroides.s__Bacteroides_xylanisolvens	6.2907748978	3.4950381398	0	0
+```
+**Merged Path abundance**
+```
+# Pathway	Sample1_Abundance	Sample2_Abundance	Sample3_Abundance	 Sample4_Abundance
+UNMAPPED	3926644.7372371694	1635421.4580625638	961801.8663788423	3750505.8833935312
+UNINTEGRATED	6811345.7875916995	2566222.8705798956	7303169.8037830554	39497717.4358818978
+UNINTEGRATED|g__Actinomyces.s__Actinomyces_sp_HMSC035G02	348.6439590084	0	0	0
+UNINTEGRATED|g__Agathobaculum.s__Agathobaculum_butyriciproducens	9862.5403549987	0	0	0
+1CMET2-PWY: folate transformations III (E. coli)	3992.1669990516	1483.5934089998	1709.9344713109	10437.1823240668
+1CMET2-PWY: folate transformations III (E. coli)|g__Alistipes.s__Alistipes_onderdonkii	11.7503732515	0	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Alistipes.s__Alistipes_putredinis	57.5598246324	16.5831762838	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Bacteroides.s__Bacteroides_caccae	30.6833922570	7.3270018081	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Bacteroides.s__Bacteroides_coprocola	250.0124401648	102.0605714820	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Bacteroides.s__Bacteroides_ovatus	21.8408833188	11.4985955368	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Bacteroides.s__Bacteroides_vulgatus	150.3095933731	60.1847365926	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Blautia.s__Ruminococcus_torques	37.5717566806	10.4296704453	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Escherichia.s__Escherichia_coli	0	0	993.3832735153	3508.5961863869
+1CMET2-PWY: folate transformations III (E. coli)|g__Parabacteroides.s__Parabacteroides_merdae	15.0576827454	6.9745217371	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Salmonella.s__Salmonella_enterica	0	0	0	3067.3629302126
+1CMET2-PWY: folate transformations III (E. coli)|unclassified	83.9685039546	0	0	0
+``` 
+**Merged Pathway coverage**
+```
+# Pathway	Microbiome1_S50_R1_Coverage	Microbiome2_S51_R1_Coverage	Microbiomeovernight1_S52_R1_Coverage	Microbiomeovernight2_S53_R1_Coverage
+UNMAPPED	1.0000000000	1.0000000000	1.0000000000	1.0000000000
+UNINTEGRATED	1.0000000000	1.0000000000	1.0000000000	1.0000000000
+1CMET2-PWY: folate transformations III (E. coli)	0.9940997287	0.2459453464	0.0000000000	0.9995904747
+1CMET2-PWY: folate transformations III (E. coli)|g__Alistipes.s__Alistipes_onderdonkii	0.1758382328	0	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Alistipes.s__Alistipes_putredinis	0.2808858572	0.1571578373	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Bacteroides.s__Bacteroides_caccae	0.2072768548	0.1974704271	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Bacteroides.s__Bacteroides_coprocola	0.1088144066	0.4017180344	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Bacteroides.s__Bacteroides_ovatus	0.0000203717	0.0218396573	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Bacteroides.s__Bacteroides_vulgatus	0.0003710575	0.1800953856	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Blautia.s__Ruminococcus_torques	0.0000000000	0.0000000000	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Escherichia.s__Escherichia_coli	0	0	0.0000000000	0.0000000000
+1CMET2-PWY: folate transformations III (E. coli)|g__Parabacteroides.s__Parabacteroides_merdae	0.0345641559	0.3923455430	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Salmonella.s__Salmonella_enterica	0	0	0	0.0000000000
+1CMET2-PWY: folate transformations III (E. coli)|unclassified	0.0000000000	0	0	0
+```
 
+**Note: Humann3 offers different utility scripts about which can be found here** [https://github.com/biobakery/humann#guides-to-humann-30-utility-scripts](https://github.com/biobakery/humann#guides-to-humann-30-utility-scripts)
