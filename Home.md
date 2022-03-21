@@ -13,7 +13,7 @@ Welcome to the gmh-sops wiki!
  * [Standard packages](Tools)
  * [kraken2](Kraken-2)
  * [phylophlan3](Phylophlan-3)
- * [Metaphlan and Humann](https://github.com/quadram-institute-bioscience/gmh-sops/wiki/Metaphlan3-and-Humann3)
+ * [Metaphlan and Humann output files](https://github.com/quadram-institute-bioscience/gmh-sops/wiki/Metaphlan3-and-Humann3)
 
 
 ### Methodological notes
