@@ -87,8 +87,6 @@ Successfully executing the pipeline on a metagenomic read of a sample produces t
 3. [Pathway coverage file](https://github.com/biobakery/humann#3-pathway-coverage-file)
 
 **1. Gene Families File:**
-* Gene families are groups of evolutionarily-related protein-coding sequences that often perform similar functions.
-* Gene Families File consist of the abundance of each gene family in the community reported in RPK (reads per kilobase) units to normalize for gene length. E.g., the output file is shown below.
 ```
 # Gene Family	sample_Abundance-RPKs
 UNMAPPED	115152.0000000000
@@ -104,22 +102,46 @@ UniRef90_A7B4S7	1000.0000000000
 UniRef90_A7B4S7|g__Blautia.s__Ruminococcus_gnavus	1000.0000000000
 UniRef90_D4KNZ2	1000.0000000000
 UniRef90_D4KNZ2|g__Eubacterium.s__Eubacterium_hallii	1000.0000000000
-UniRef90_I3BKM4	1000.0000000000
-UniRef90_I3BKM4|g__Bifidobacterium.s__Bifidobacterium_longum	1000.0000000000
-UniRef90_A7B5X1	994.0903833230
-UniRef90_A7B5X1|g__Blautia.s__Ruminococcus_gnavus	972.3790453827
-UniRef90_A7B5X1|unclassified	21.7113379402
-UniRef90_A7B6K2	682.5084376619
 ```
-* > `UNMAPPED` = a Total number of reads that do not map to any gene families.
-  > `UniRef90_A0A0M0VMD0	2000.0000000000` Indicates the relative abundance of `A0A0M0VMD0 (UniRef90 Gene Family)` in the `sample` i.e., 2000.
-  > `UniRef90_A0A0M0VMD0|g__Bifidobacterium.s__Bifidobacterium_longum	2000.0000000000` Indicates relative `A0A0M0VMD0 (UniRef90 Gene Family)` in `g__Bifidobacterium.s__Bifidobacterium_longum`.
+> `UNMAPPED` = a Total number of reads that do not map to any gene families. \
+> `UniRef90_A0A0M0VMD0	2000.0000000000` Indicates the relative abundance of `A0A0M0VMD0 (UniRef90 Gene Family)` in the `sample` i.e., 2000. \
+> `UniRef90_A0A0M0VMD0|g__Bifidobacterium.s__Bifidobacterium_longum 2000.0000000000` Indicates relative `A0A0M0VMD0 (UniRef90 Gene Family)` in `g__Bifidobacterium.s__Bifidobacterium_longum`.
+
+* Gene families are groups of evolutionarily-related protein-coding sequences that often perform similar functions.
+* Gene Families File consist of the abundance of each gene family in the community reported in RPK (reads per kilobase) units to normalize for gene length.
 * RPK values can be further sum-normalized to adjust for differences in sequencing depth across samples by using a utility script [humann_renorm_table](https://github.com/biobakery/humann#humann_renorm_table)
 * HUMAnN 3.0 uses the MetaPhlAn2 software along with the ChocoPhlAn database and translated search database for this computation.
 * The UniRef90_unknown values represent the total abundance of reads which map to ChocoPhlAn nucleotide sequences that do not have a UniRef90 annotation.
 
 **2. Path Abundance File:**
-* 
+```
+# Pathway	sample_Abundance
+UNMAPPED	40796.5803457015
+UNINTEGRATED	61137.9031336611
+UNINTEGRATED|unclassified	39258.2291570060
+UNINTEGRATED|g__Eubacterium.s__Eubacterium_hallii	13718.0060457384
+UNINTEGRATED|g__Blautia.s__Ruminococcus_gnavus	8180.8962902680
+PWY-7238: sucrose biosynthesis II	119.2533495596
+PWY-7238: sucrose biosynthesis II|unclassified	103.4461062902
+PWY-7238: sucrose biosynthesis II|g__Eubacterium.s__Eubacterium_hallii	14.1151978910
+PWY-5941: glycogen degradation II	115.3815881854
+PWY-5941: glycogen degradation II|unclassified	98.2852118438
+PWY-5941: glycogen degradation II|g__Eubacterium.s__Eubacterium_hallii	15.4308190184
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)	109.7337991462
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|unclassified	89.1165043440
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|g__Eubacterium.s__Eubacterium_hallii	15.9779973229
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|g__Blautia.s__Ruminococcus_gnavus	6.8460717748
+```
+> `**UNMAPPED**` represents the total number  of reads not mapped to any of the gene families and it is converted into the equivalent pathway abundance (https://github.com/biobakery/humann#2-pathway-abundance-file). \
+> `**UNINTEGRATED**` Indicates the gene families that don't belong to any of the known pathways. It is converted into the equivalent pathway abundance (https://github.com/biobakery/humann#2-pathway-abundance-file).
+
+* This file details the abundance of each pathway in the community as a function of the abundances of the pathway's component reactions, with each reaction's abundance computed as the sum over abundances of genes catalyzing the reaction.
+* Pathways with zero abundance are not included in the file.
+* Pathway abundance (`For e.g. GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)	109.7337991462`) is proportional to the number of complete "copies" of the pathway in the community. Thus, for a simple linear pathway RXN1â†’RXN2â†’RXN3â†’RXN4, if RXN1 is 10 times as abundant as RXNs 2-4, the pathway abundance will be driven by the abundances of RXNs 2-4.
+* Unlike gene abundance, a pathway's community-level abundance is not necessarily the sum of its stratified abundance values. For example, continuing with the simple linear pathway example introduced above, if the abundances of RXNs 1-4 are [5, 5, 10, 10] in Species_A and [10, 10, 5, 5] in Species_B, HUMAnN 3.0 would report that Species_A and Species_B each contribute 5 complete copies of the pathway. However, at the community level, the reaction totals are [15, 15, 15, 15], and thus HUMAnN 3.0 would report 15 complete copies.
+* For further reference for the above explanation please refer here [https://forum.biobakery.org/t/humann3-pathway-abundance-table-pathway-sum-and-species-sum-different/1471](https://forum.biobakery.org/t/humann3-pathway-abundance-table-pathway-sum-and-species-sum-different/1471)
+* By default, HUMAnN 3.0 uses MetaCyc pathway definitions and MinPath to identify a parsimonious set of pathways which explain observed reactions in the community.
+
 
 
 
