@@ -231,4 +231,6 @@ UNINTEGRATED	1.0000000000	1.0000000000	1.0000000000	1.0000000000
 1CMET2-PWY: folate transformations III (E. coli)|unclassified	0.0000000000	0	0	0
 ```
 
-**Note: Humann3 offers different utility scripts about which can be found here** [https://github.com/biobakery/humann#guides-to-humann-30-utility-scripts](https://github.com/biobakery/humann#guides-to-humann-30-utility-scripts)
+**Note: Both Metaphlan and Humann offers different utility scripts about which can be found here**
+* HUManN [https://github.com/biobakery/humann#guides-to-humann-30-utility-scripts](https://github.com/biobakery/humann#guides-to-humann-30-utility-scripts)
+* MetaPhlAn: \ [https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0#utility-scripts](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-3.0#utility-scripts) \ [https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn2#utility-scripts](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn2#utility-scripts) \ [https://github.com/biobakery/biobakery/wiki/metaphlan3#metaphlan-30-tutorial](https://github.com/biobakery/biobakery/wiki/metaphlan3#metaphlan-30-tutorial)
