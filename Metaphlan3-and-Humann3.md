@@ -68,9 +68,9 @@ k__Archaea|p__Euryarchaeota|c__Methanobacteria|o__Methanobacteriales|f__Methanob
 ```
 
 # Humann
-HUMAnN is a pipeline for profiling the presence/absence and abundance of microbial pathways in a community from metagenomic or metatranscriptomic sequencing data (typically millions of short DNA/RNA reads). This process, referred to as functional profiling, aims to describe the metabolic potential of a microbial community and its members. For further information about the pipeline please refer to [HUMAnN 3.0 User Manual](https://github.com/biobakery/humann#humann-30-user-manual)
+HUMAnN is a pipeline for profiling the presence/absence and abundance of microbial pathways in a community from metagenomic or metatranscriptomic sequencing data (typically millions of short DNA/RNA reads). This process, referred to as functional profiling, aims to describe the metabolic potential of a microbial community and its members. For further information about the pipeline, please refer to [HUMAnN 3.0 User Manual](https://github.com/biobakery/humann#humann-30-user-manual)
 
-Does not use the paired-end reads information for computation. That means paired-end reads are treated as single-end reads of a sample.
+Does not use the paired-end reads information for computation. That means paired-end reads will be treated as single-end reads of a sample.
 
 ### Installation, Databases and Usage
 * For initial installation of HUMAnN 3.0: [https://github.com/biobakery/humann#initial-installation](https://github.com/biobakery/humann#initial-installation)
@@ -81,10 +81,45 @@ Does not use the paired-end reads information for computation. That means paired
 **Note: HUManN pipeline works with single read file. Hence, prepare an interleaved fastq file as input from the paired-end reads of a sample.**
 
 ### Output files
-On successful completion of the pipeline on a metagenomic reads of a sample, it produces three outputs.
+Successfully executing the pipeline on a metagenomic read of a sample produces three outputs per sample.
 1. [Gene Families File](https://github.com/biobakery/humann#1-gene-families-file)
 2. [Path Abundance File](https://github.com/biobakery/humann#2-pathway-abundance-file)
 3. [Pathway coverage file](https://github.com/biobakery/humann#3-pathway-coverage-file)
+
+**1. Gene Families File:**
+* Gene families are groups of evolutionarily-related protein-coding sequences that often perform similar functions.
+* Gene Families File consist of the abundance of each gene family in the community reported in RPK (reads per kilobase) units to normalize for gene length. E.g., the output file is shown below.
+```
+# Gene Family	sample_Abundance-RPKs
+UNMAPPED	115152.0000000000
+UniRef90_A0A0M0VMD0	2000.0000000000
+UniRef90_A0A0M0VMD0|g__Bifidobacterium.s__Bifidobacterium_longum	2000.0000000000
+UniRef90_C0EWA3	2000.0000000000
+UniRef90_C0EWA3|g__Eubacterium.s__Eubacterium_hallii	2000.0000000000
+UniRef90_I3BAJ8	2000.0000000000
+UniRef90_I3BAJ8|g__Bifidobacterium.s__Bifidobacterium_longum	2000.0000000000
+UniRef90_A7B6Q1	1557.7046827047
+UniRef90_A7B6Q1|g__Blautia.s__Ruminococcus_gnavus	1557.7046827047
+UniRef90_A7B4S7	1000.0000000000
+UniRef90_A7B4S7|g__Blautia.s__Ruminococcus_gnavus	1000.0000000000
+UniRef90_D4KNZ2	1000.0000000000
+UniRef90_D4KNZ2|g__Eubacterium.s__Eubacterium_hallii	1000.0000000000
+UniRef90_I3BKM4	1000.0000000000
+UniRef90_I3BKM4|g__Bifidobacterium.s__Bifidobacterium_longum	1000.0000000000
+UniRef90_A7B5X1	994.0903833230
+UniRef90_A7B5X1|g__Blautia.s__Ruminococcus_gnavus	972.3790453827
+UniRef90_A7B5X1|unclassified	21.7113379402
+UniRef90_A7B6K2	682.5084376619
+```
+* > `UNMAPPED` = a Total number of reads that do not map to any gene families.
+  > `UniRef90_A0A0M0VMD0	2000.0000000000` Indicates the relative abundance of `A0A0M0VMD0 (UniRef90 Gene Family)` in the `sample` i.e., 2000.
+  > `UniRef90_A0A0M0VMD0|g__Bifidobacterium.s__Bifidobacterium_longum	2000.0000000000` Indicates relative `A0A0M0VMD0 (UniRef90 Gene Family)` in `g__Bifidobacterium.s__Bifidobacterium_longum`.
+* RPK values can be further sum-normalized to adjust for differences in sequencing depth across samples by using a utility script [humann_renorm_table](https://github.com/biobakery/humann#humann_renorm_table)
+* HUMAnN 3.0 uses the MetaPhlAn2 software along with the ChocoPhlAn database and translated search database for this computation.
+* The UniRef90_unknown values represent the total abundance of reads which map to ChocoPhlAn nucleotide sequences that do not have a UniRef90 annotation.
+
+**2. Path Abundance File:**
+* 
 
 
 
