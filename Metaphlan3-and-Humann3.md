@@ -214,7 +214,7 @@ UNINTEGRATED|g__Agathobaculum.s__Agathobaculum_butyriciproducens	9862.5403549987
 ``` 
 **Merged Pathway coverage**
 ```
-# Pathway	Microbiome1_S50_R1_Coverage	Microbiome2_S51_R1_Coverage	Microbiomeovernight1_S52_R1_Coverage	Microbiomeovernight2_S53_R1_Coverage
+# Pathway	Sample1_Coverage	Sample2_Coverage	Sample3_Coverage	Sample4_Coverage
 UNMAPPED	1.0000000000	1.0000000000	1.0000000000	1.0000000000
 UNINTEGRATED	1.0000000000	1.0000000000	1.0000000000	1.0000000000
 1CMET2-PWY: folate transformations III (E. coli)	0.9940997287	0.2459453464	0.0000000000	0.9995904747
