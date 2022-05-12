@@ -1,9 +1,10 @@
 # nf-core/MAG taxonomy
 
-The **Taxonomy** output is a directory with the taxonomy classification of the bins.
 
 ## Files
 
+The **Taxonomy** output is a directory with the taxonomy classification of the bins.
+In this example three metagenomes have been provided to be assembled and binned.
 ```
 sub-mag/Taxonomy/GTDB-Tk/
  ├── MEGAHIT 
