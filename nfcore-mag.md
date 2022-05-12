@@ -1,4 +1,8 @@
 # nf-core/MAG
 
-* Link: [nf-co.re/mag](https://nf-co.re/mag)
-* Repository: [mag](https://github.com/nf-core/mag)
+* :link: Link: [nf-co.re/mag](https://nf-co.re/mag)
+* :package: Repository: [Github](https://github.com/nf-core/mag#readme)
+
+## Output notes
+
+* [Taxonomy](nfcoremag-taxonomy)
