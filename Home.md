@@ -15,6 +15,9 @@ Welcome to the gmh-sops wiki!
  * [phylophlan3](Phylophlan-3)
  * [Metaphlan and Humann output files](https://github.com/quadram-institute-bioscience/gmh-sops/wiki/Metaphlan3-and-Humann3)
 
+### External pipelines
+
+ * [nf-core/MAG](nfcore-mag)
 
 ### Methodological notes
  * [Metabarcoding analysis using Lotus 1.64](Lotus-1.64)
