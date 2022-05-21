@@ -3,7 +3,11 @@ Welcome to the gmh-sops wiki!
 ### Pipelines
  * [Human reads removal](HostZap)
  * [Metagenomes and Metaviromes](MagentaFlow)
+   * [Metavirome specific pipeline: MetaPhage](https://github.com/MattiaPandolfoVR/MetaPhage)
  * [MAGs and Bacterial isolates (MisoFlow)](MisoFlow)
+
+### Galaxy pipelines
+Available from QIB Intranet - documented in Confluencs
  * QC of shotgun metagenomics (Galaxy)
  * Read profiling of shotgun metagenomics (Galaxy)
  * Assembly-based analyses of shotgun metagenomics (Galaxy)
