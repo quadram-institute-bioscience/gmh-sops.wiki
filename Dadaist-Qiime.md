@@ -1,5 +1,6 @@
 
 > This SOP describes how nf-core/ampliseq and Dadaist2 have been used to analyse a metabarcoding experiment
+> The document contains primers and databases for both 16S and ITS, choose the appropriate wording according to  your experiments
 
 ## Methods
 
