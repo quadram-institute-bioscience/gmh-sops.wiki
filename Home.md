@@ -16,6 +16,7 @@ Available from QIB Intranet - documented in Confluencs
 ### Methods
  * [Metabarcoding analysis using Lotus 1.64](Lotus-1.64)
  * [Metabarcoding analysis using Dadaist2](Dadaist2-ITS)
+ * [Metabarcoding analysis hybrid Qiime2/Dadaist2](Dadaist-Qiime)
  * [Whole Metagenome Shotgun profiling (2020)](wms-2020)
  * [Whole Metagenome Shotgun functional profiling (2021-2022)](wms-fun-2022)
 
